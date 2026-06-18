@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Register</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="loginContainer">
+
+<div class="loginBox">
+
+<h1>To-Do List</h1>
+
+<h2>Create Account</h2>
+
+<input
+type="text"
+id="fullname"
+placeholder="Full Name">
+
+<input
+type="text"
+id="username"
+placeholder="User ID">
+
+<input
+type="email"
+id="email"
+placeholder="Email Address">
+
+<input
+type="password"
+id="password"
+placeholder="Create Password"
+onkeyup="checkPassword()">
+
+<input
+type="password"
+id="confirmPassword"
+placeholder="Confirm Password">
+
+
+
+<button onclick="registerUser()">
+
+Register
+
+</button>
+
+<p class="bottomText">
+
+Already have an account?
+
+<a href="index.html">
+
+Login
+
+</a>
+
+</p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

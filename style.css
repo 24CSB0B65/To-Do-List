@@ -1,0 +1,926 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#243746,#344955);
+
+}
+
+.container{
+
+    width:700px;
+
+    text-align:center;
+
+}
+
+.title{
+
+    font-size:90px;
+
+    color:#f7dede;
+
+    font-weight:300;
+
+    margin-bottom:40px;
+
+}
+
+.cursor{
+
+    animation:blink .8s infinite;
+
+    color:black;
+
+}
+
+@keyframes blink{
+
+    50%{
+
+        opacity:0;
+
+    }
+
+}
+
+.inputBox{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.inputBox input{
+
+    width:520px;
+
+    height:50px;
+
+    border:none;
+
+    outline:none;
+
+    padding-left:20px;
+
+    background:#111;
+
+    color:white;
+
+    border-radius:25px 0 0 25px;
+
+    font-size:20px;
+
+}
+
+.inputBox input::placeholder{
+
+    color:#999;
+
+}
+
+.inputBox button{
+
+    width:160px;
+
+    border:none;
+
+    background:#f5dfdf;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    border-radius:0 25px 25px 0;
+
+    transition:.3s;
+
+}
+
+.inputBox button:hover{
+
+    background:white;
+
+    transform:scale(1.03);
+
+}
+
+#clock{
+
+    margin-top:40px;
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:300;
+
+}
+
+@media(max-width:768px){
+
+.title{
+
+font-size:55px;
+
+}
+
+.container{
+
+width:95%;
+
+}
+
+.inputBox{
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+.inputBox input{
+
+width:100%;
+
+border-radius:15px;
+
+}
+
+.inputBox button{
+
+width:100%;
+
+height:50px;
+
+border-radius:15px;
+
+}
+
+}
+/* Opening Animation */
+
+body{
+
+    opacity:0;
+
+    animation:fadeIn .8s ease forwards;
+
+}
+
+/* Closing Animation */
+
+body.fadeOut{
+
+    animation:fadeOut .6s ease forwards;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+        transform:scale(1.05);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes fadeOut{
+
+    from{
+
+        opacity:1;
+        transform:scale(1);
+
+    }
+
+    to{
+
+        opacity:0;
+        transform:scale(.95);
+
+    }
+
+}
+/* ===========================
+   GENERAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0a2740,#071d2d);
+}
+
+
+/* ===========================
+   LANDING PAGE
+=========================== */
+
+.container{
+
+    width:700px;
+    text-align:center;
+
+}
+
+.title{
+
+    font-size:90px;
+    color:#f8dddd;
+    font-weight:300;
+    margin-bottom:40px;
+
+}
+
+.cursor{
+
+    animation:blink .8s infinite;
+
+}
+
+@keyframes blink{
+
+50%{
+
+opacity:0;
+
+}
+
+}
+
+.inputBox{
+
+display:flex;
+justify-content:center;
+
+}
+
+.inputBox input{
+
+width:520px;
+height:50px;
+border:none;
+outline:none;
+padding-left:20px;
+font-size:18px;
+background:#111;
+color:white;
+border-radius:30px 0 0 30px;
+
+}
+
+.inputBox input::placeholder{
+
+color:#888;
+
+}
+
+.inputBox button{
+
+width:170px;
+background:#f6dddd;
+border:none;
+font-size:20px;
+cursor:pointer;
+border-radius:0 30px 30px 0;
+transition:.3s;
+
+}
+
+.inputBox button:hover{
+
+background:white;
+
+}
+
+#clock{
+
+margin-top:30px;
+font-size:22px;
+color:white;
+
+}
+
+
+/* ===========================
+   PAGE ANIMATION
+=========================== */
+
+body{
+
+opacity:0;
+animation:fadeIn .7s forwards;
+
+}
+
+body.fadeOut{
+
+animation:fadeOut .6s forwards;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+transform:scale(1.05);
+
+}
+
+to{
+
+opacity:1;
+transform:scale(1);
+
+}
+
+}
+
+@keyframes fadeOut{
+
+from{
+
+opacity:1;
+
+}
+
+to{
+
+opacity:0;
+transform:scale(.95);
+
+}
+
+}
+
+
+/* ===========================
+   TASK PAGE
+=========================== */
+
+.taskPage{
+
+background:#06233a;
+
+}
+
+.wrapper{
+
+width:1000px;
+height:600px;
+
+display:flex;
+
+background:#082c46;
+
+box-shadow:0 0 30px rgba(0,0,0,.5);
+
+border-radius:10px;
+
+overflow:hidden;
+
+}
+
+
+/* ===========================
+   LEFT PANEL
+=========================== */
+
+.leftPanel{
+
+width:140px;
+
+background:#0d3855;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.leftPanel h1{
+
+writing-mode:vertical-rl;
+
+transform:rotate(180deg);
+
+font-size:60px;
+
+color:white;
+
+letter-spacing:4px;
+
+}
+
+
+/* ===========================
+   RIGHT PANEL
+=========================== */
+
+.rightPanel{
+
+flex:1;
+
+padding:40px;
+
+}
+
+.rightPanel h2{
+
+color:white;
+
+font-size:40px;
+
+margin-bottom:25px;
+
+}
+
+
+/* ===========================
+   INPUT
+=========================== */
+
+.taskInput{
+
+display:flex;
+
+gap:10px;
+
+margin-bottom:30px;
+
+}
+
+.taskInput input{
+
+flex:1;
+
+height:45px;
+
+padding-left:15px;
+
+font-size:18px;
+
+border:none;
+
+outline:none;
+
+background:#103d5c;
+
+color:white;
+
+border-bottom:2px solid #2f6f93;
+
+}
+
+.taskInput input::placeholder{
+
+color:#bbb;
+
+}
+
+.taskInput button{
+
+width:120px;
+
+background:#f4b400;
+
+color:white;
+
+font-size:18px;
+
+border:none;
+
+cursor:pointer;
+
+border-radius:4px;
+
+transition:.3s;
+
+}
+
+.taskInput button:hover{
+
+background:#ffcb3d;
+
+}
+
+
+/* ===========================
+   TASK LIST
+=========================== */
+
+#taskList{
+
+list-style:none;
+
+}
+
+#taskList li{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:15px 0;
+
+border-bottom:1px solid rgba(255,255,255,.15);
+
+color:white;
+
+font-size:18px;
+
+}
+
+
+/* Checkbox */
+
+label{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+cursor:pointer;
+
+}
+
+input[type="checkbox"]{
+
+width:18px;
+
+height:18px;
+
+cursor:pointer;
+
+}
+
+
+/* ===========================
+   COMPLETED TASK
+=========================== */
+
+.completed span{
+
+text-decoration:line-through;
+
+color:#9ca9b5;
+
+opacity:.7;
+
+}
+
+
+/* ===========================
+   DELETE BUTTON
+=========================== */
+
+.deleteBtn{
+
+background:#ff5c7c;
+
+color:white;
+
+border:none;
+
+padding:8px 18px;
+
+cursor:pointer;
+
+border-radius:4px;
+
+transition:.3s;
+
+}
+
+.deleteBtn:hover{
+
+background:#ff2f58;
+
+}
+
+
+/* ===========================
+   HOVER EFFECT
+=========================== */
+
+#taskList li:hover{
+
+background:rgba(255,255,255,.05);
+
+padding-left:10px;
+
+transition:.3s;
+
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+.wrapper{
+
+width:95%;
+flex-direction:column;
+height:auto;
+
+}
+
+.leftPanel{
+
+width:100%;
+height:80px;
+
+}
+
+.leftPanel h1{
+
+writing-mode:horizontal-tb;
+
+transform:none;
+
+font-size:35px;
+
+}
+
+.taskInput{
+
+flex-direction:column;
+
+}
+
+.taskInput button{
+
+width:100%;
+
+}
+
+}
+.taskInfo{
+
+display:flex;
+
+flex-direction:column;
+
+margin-left:10px;
+
+}
+
+.taskDate{
+
+color:#bfbfbf;
+
+font-size:12px;
+
+margin-top:4px;
+
+}
+
+.buttons{
+
+display:flex;
+
+gap:10px;
+
+}
+
+.editBtn{
+
+background:#2d8cff;
+
+color:white;
+
+border:none;
+
+padding:8px 15px;
+
+border-radius:4px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.editBtn:hover{
+
+background:#0066ff;
+
+}
+
+#taskTime{
+
+width:220px;
+
+padding:10px;
+
+background:#103d5c;
+
+border:none;
+
+color:white;
+
+border-radius:5px;
+
+}
+
+.completed .taskText{
+
+text-decoration:line-through;
+
+color:#999;
+
+}
+.loginContainer{
+
+width:100%;
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:linear-gradient(135deg,#081c2d,#0d3b5f);
+
+}
+
+.loginBox{
+
+width:380px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(10px);
+
+padding:40px;
+
+border-radius:15px;
+
+box-shadow:0 0 20px rgba(0,0,0,.5);
+
+text-align:center;
+
+}
+
+.loginBox h1{
+
+color:white;
+
+margin-bottom:10px;
+
+font-size:38px;
+
+}
+
+.loginBox h2{
+
+color:#f4b400;
+
+margin-bottom:30px;
+
+}
+
+.loginBox input{
+
+width:100%;
+
+height:45px;
+
+margin-bottom:20px;
+
+padding-left:15px;
+
+border:none;
+
+outline:none;
+
+border-radius:6px;
+
+background:#143c5c;
+
+color:white;
+
+font-size:16px;
+
+}
+
+.loginBox input::placeholder{
+
+color:#cccccc;
+
+}
+
+.loginBox button{
+
+width:100%;
+
+height:45px;
+
+background:#f4b400;
+
+color:white;
+
+font-size:18px;
+
+border:none;
+
+border-radius:6px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.loginBox button:hover{
+
+background:#ffca28;
+
+}
+.passwordRules{
+
+margin:15px 0;
+
+text-align:left;
+
+font-size:14px;
+
+}
+
+.passwordRules p{
+
+margin:6px 0;
+
+color:red;
+
+}
+
+.bottomText{
+
+margin-top:20px;
+
+color:white;
+
+}
+
+.bottomText a{
+
+color:#f4b400;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+.bottomText a:hover{
+
+text-decoration:underline;
+
+}
